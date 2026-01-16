@@ -4,11 +4,11 @@ export const fetchAdmissionAnalytics = async (startDate, endDate) => {
   await new Promise((res) => setTimeout(res, 800));
 
   let trends = [
-    { date: "2024-07-01", count: 80 },
-    { date: "2024-07-05", count: 120 },
-    { date: "2024-07-10", count: 200 },
-    { date: "2024-07-15", count: 260 },
-    { date: "2024-07-20", count: 340 },
+    { date: "2026-01-01", count: 80 },
+    { date: "2026-01-05", count: 120 },
+    { date: "2026-01-10", count: 200 },
+    { date: "2026-01-15", count: 260 },
+    { date: "2026-01-16", count: 340 },
   ];
 
   if (startDate) {
